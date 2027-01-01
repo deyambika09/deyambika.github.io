@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ambika Dey - Aspiring Software Developer Portfolio">
+<title>Ambika Dey | Developer Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1020;
+    color: #f5f5ff;
+    line-height: 1.7;
+}
+
+header {
+    background: #141c32;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #91a5ff;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 16px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #91a5ff;
+}
+
+.hero {
+    min-height: 480px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 55px);
+    color: #91a5ff;
+    margin: 12px 0;
+}
+
+.hero h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #b9c2d9;
+    max-width: 650px;
+}
+
+.btn {
+    display: inline-block;
+    margin: 22px 8px;
+    padding: 12px 24px;
+    background: #8298ff;
+    color: #101629;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+section {
+    padding: 65px 9%;
+}
+
+.section-title {
+    color: #91a5ff;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.about-box, .card {
+    background: #172139;
+    padding: 25px;
+    border-radius: 13px;
+    border: 1px solid #293654;
+}
+
+.about-box p, .card p {
+    color: #c2cbe0;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.skills span {
+    background: #202e4c;
+    padding: 10px 18px;
+    border-radius: 25px;
+    color: #b7c5ff;
+    border: 1px solid #34456c;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #8298ff;
+}
+
+.card h3 {
+    color: #9eafff;
+    margin-bottom: 12px;
+}
+
+.tech {
+    color: #91a5ff !important;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.education-item {
+    margin-bottom: 18px;
+}
+
+.contact a {
+    color: #91a5ff;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+}
+
+.contact p {
+    margin-bottom: 12px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #141c32;
+    color: #b9c2d9;
+}
+
+@media(max-width:650px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+        line-height: 2.5;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">Ambika Dey</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#training">Training</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+</header>
+
+<!-- HOME SECTION -->
+
+<div class="hero" id="home">
+
+    <p>WELCOME TO MY PORTFOLIO</p>
+
+    <h1>Hi, I'm Ambika Dey</h1>
+
+    <h3>Aspiring Software Developer</h3>
+
+    <p>
+        Computer Science and Engineering Student
+        passionate about Python Development,
+        Artificial Intelligence and Machine Learning.
+    </p>
+
+    <div>
+
+        <a href="#projects" class="btn">
+            Explore My Projects
+        </a>
+
+        <a href="#contact" class="btn">
+            Contact Me
+        </a>
+
+    </div>
+
+</div>
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about-box">
+
+        <p>
+            I am Ambika Dey, a Computer Science and
+            Engineering student at Ideal Institute
+            of Engineering under MAKAUT.
+
+            I am an aspiring Software Developer with
+            an interest in Python Programming,
+            Database Management, Artificial Intelligence
+            and Machine Learning.
+
+            I enjoy developing practical software
+            applications and exploring new technologies.
+
+            I have worked on multiple academic and
+            technical projects involving Python,
+            MySQL, Flask, SQLite and AI-based solutions.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <h2 class="section-title">Technical Skills</h2>
+
+    <div class="skills">
+
+        <span>Python</span>
+        <span>C Programming</span>
+        <span>SQL</span>
+        <span>MySQL</span>
+        <span>SQLite</span>
+        <span>Flask</span>
+        <span>Tkinter</span>
+        <span>Pandas</span>
+        <span>Scikit-learn</span>
+        <span>Artificial Intelligence</span>
+        <span>Machine Learning</span>
+        <span>GitHub</span>
+
+    </div>
+
+</section>
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="card">
+
+            <h3>01. Automated Resume Analyzer</h3>
+
+            <p>
+                A Python-based application that analyzes
+                resumes, extracts candidate information,
+                identifies skills and compares them
+                with job requirements.
+            </p>
+
+            <p class="tech">
+                Python | PyPDF2 | SQLite
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>02. Attendance Tracker with Face Recognition</h3>
+
+            <p>
+                A group project designed to track
+                attendance using face recognition
+                technology and maintain attendance records.
+            </p>
+
+            <p class="tech">
+                Python | Face Recognition
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>03. Employees Attendance Management System</h3>
+
+            <p>
+                A software application designed to
+                organize and manage employee attendance
+                information and records.
+            </p>
+
+            <p class="tech">
+                Python | Database Management
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>04. AI-Driven Personalized Email Campaign Optimization</h3>
+
+            <p>
+                An AI-based application focusing on
+                customer segmentation, email campaign
+                optimization, A/B subject comparison
+                and send-time prediction.
+            </p>
+
+            <p class="tech">
+                Python | Tkinter | MySQL |
+                Pandas | Scikit-learn | Matplotlib
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>05. Convo AI</h3>
+
+            <p>
+                A conversational AI application that
+                supports contextual conversations
+                and stores conversation history
+                using a database.
+            </p>
+
+            <p class="tech">
+                Python | Flask | MySQL
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>06. AI-Powered DevSecOps Platform</h3>
+
+            <p>
+                A platform for automated code
+                vulnerability detection, explanation
+                and remediation, helping identify
+                potential security issues in source code.
+            </p>
+
+            <p class="tech">
+                Python | Flask | MySQL |
+                Code Security Analysis
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- EDUCATION SECTION -->
+
+<section id="education">
+
+    <h2 class="section-title">Education</h2>
+
+    <div class="card education-item">
+
+        <h3>Bachelor of Technology (B.Tech)</h3>
+
+        <p>Computer Science and Engineering</p>
+
+        <p>Ideal Institute of Engineering</p>
+
+        <p>MAKAUT | Pursuing</p>
+
+        <p>CGPA: 7.20 / 10.00 (Till 6th Semester)</p>
+
+    </div>
+
+    <div class="card education-item">
+
+        <h3>Higher Secondary (Class XII)</h3>
+
+        <p>
+            Chakdaha Basanta Kumari Balika Vidyapith (HS)
+        </p>
+
+        <p>Percentage: 60.8%</p>
+
+    </div>
+
+    <div class="card education-item">
+
+        <h3>Secondary (Class X)</h3>
+
+        <p>
+            Chakdaha Basanta Kumari Balika Vidyapith (HS)
+        </p>
+
+        <p>Percentage: 76.14%</p>
+
+    </div>
+
+</section>
+
+<!-- TRAINING SECTION -->
+
+<section id="training">
+
+    <h2 class="section-title">Training & Experience</h2>
+
+    <div class="card education-item">
+
+        <h3>Persevex</h3>
+
+        <p>
+            Data Science Training / Internship Experience
+        </p>
+
+    </div>
+
+    <div class="card education-item">
+
+        <h3>Kanchrapara AIMS Institute</h3>
+
+        <p>
+            Python and C Programming Training
+        </p>
+
+        <p>
+            Course Score: 92%
+        </p>
+
+    </div>
+
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <h2 class="section-title">Contact & Profiles</h2>
+
+    <div class="card contact">
+
+        <p>
+            <strong>Email:</strong>
+            <a href="mailto:deyambika04@gmail.com">
+                deyambika04@gmail.com
+            </a>
+        </p>
+
+        <p>
+            <strong>LinkedIn:</strong>
+            <a href="https://www.linkedin.com/in/ambika-dey-aa8528438"
+            target="_blank" rel="noopener noreferrer">
+                linkedin.com/in/ambika-dey-aa8528438
+            </a>
+        </p>
+
+        <p>
+            <strong>GitHub:</strong>
+            <a href="https://github.com/deyambika09"
+            target="_blank" rel="noopener noreferrer">
+                github.com/deyambika09
+            </a>
+        </p>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2027 Ambika Dey |
+        Aspiring Software Developer
+    </p>
+
+</footer>
+
+</body>
+</html>
